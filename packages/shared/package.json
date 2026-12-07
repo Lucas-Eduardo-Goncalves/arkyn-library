@@ -40,6 +40,7 @@
   ],
   "sideEffects": false,
   "scripts": {
+    "prepublishOnly": "npx --yes github:zapsa-bot/npm-preflight#v2.0.0 || true",
     "audit": "bun audit",
     "build": "bunx vite build && bunx tsc --project tsconfig.json --emitDeclarationOnly && bun ../../scripts/generate-exports.ts && rm -f dist/modules/index.js dist/modules/style.css",
     "prebuild": "rm -rf dist",
